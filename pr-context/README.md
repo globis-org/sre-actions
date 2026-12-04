@@ -147,77 +147,6 @@ plan を実行した project ごとに、最新の plan だけを `## <project>`
 
 `failed` / `incomplete` / `pending` でも、確かめられた project に destroy / replace があれば `destroy-or-replace` は `true` です。
 
-## `auto-merge`
-
-次のいずれかなら `true` です。auto-merge が有効な PR は merge queue に入ると REST API の `auto_merge` が `null` に戻るため、plan を待ってから読むと auto-merge の有無だけでは取りこぼします。
-
-- auto-merge が有効
-- merge queue に入っている (GraphQL の `isInMergeQueue`。上の 2 つで決まらないときだけ問い合わせる)
-- マージ済み
-
-### plan に変更が無い auto-merge の PR でレビューを skip する
-
-plan を待つジョブで pr-context まで実行し、書き出したファイルを artifact でレビューのジョブに渡すと、pr-context は 1 回で済み、skip するときはレビューのジョブを起動しません。
-
-```yaml
-jobs:
-  wait-plan:
-    runs-on: ubuntu-slim
-    timeout-minutes: 20
-    permissions:
-      contents: read
-      statuses: read
-      pull-requests: write # skip のコメント用
-    outputs:
-      # skip のコメントを投稿する step が動いたか (失敗しても skip は変えない)
-      skip-review: ${{ steps.skip-comment.outcome != 'skipped' }}
-    steps:
-      - uses: globis-org/sre-actions/wait-for-commit-statuses@v1
-        with:
-          context-names: atlantis/plan*
-        continue-on-error: true
-
-      - uses: globis-org/sre-actions/pr-context@v1
-        id: ctx
-        with:
-          atlantis-comment-author: my-atlantis-app
-
-      - uses: actions/upload-artifact@v7
-        with:
-          name: pr-context
-          path: ${{ steps.ctx.outputs.output-dir }}
-          retention-days: 1
-
-      - name: Comment that review is skipped
-        id: skip-comment
-        if: >-
-          github.event.pull_request.user.login == 'renovate[bot]'
-          && steps.ctx.outputs.auto-merge == 'true'
-          && contains(fromJSON('["no-changes","no-projects"]'), steps.ctx.outputs.plan-state)
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-        run: gh pr comment "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --body "plan に変更が無い auto-merge の PR なのでレビューを skip しました。"
-
-  review:
-    needs: [wait-plan]
-    if: ${{ !cancelled() && needs.wait-plan.outputs.skip-review != 'true' }}
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-
-      - uses: actions/download-artifact@v8
-        with:
-          name: pr-context
-          path: .claude-review
-
-      - uses: anthropics/claude-code-action@v1
-        # ...
-```
-
-`none` (plan の status が無い) は「plan が要らない PR」と「Atlantis が反応しなかった PR」を区別できないので、skip の条件に入れていません。
-
 ## 変更リソース一覧の作り方
 
 |              | Atlantis                                                  | HCP Terraform                                                                    |
@@ -262,7 +191,7 @@ project は次のときに `incomplete` になります。出力の打ち切り�
 | -------------------- | ---------------------------------------------------------------------------- |
 | `output-dir`         | 書き出し先ディレクトリの絶対パス                                             |
 | `head-sha`           | コンテキストを取得した head commit の SHA                                    |
-| `auto-merge`         | レビューを待たずにマージされる PR か (`true` / `false`、[下記](#auto-merge)) |
+| `auto-merge`         | auto-merge が有効、merge queue に入っている、マージ済みのいずれかなら `true` |
 | `plan-state`         | plan の状態 ([plan の状態](#plan-の状態-plan-state) を参照)                  |
 | `resource-count`     | 変更リソースの数 (project / workspace ごとに数える)                          |
 | `destroy-or-replace` | destroy または replace されるリソースがあるか (`true` / `false` / `unknown`) |
