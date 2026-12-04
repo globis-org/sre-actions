@@ -13,6 +13,7 @@ import {
   type StatusRecord,
 } from './atlantis'
 import { commentableLines } from './diff'
+import { autoMerge } from './merge'
 import type { Plan } from './plan'
 import { TfcClient } from './tfc'
 import { collectHcpPlan, workspaceStatuses } from './hcp'
@@ -142,8 +143,26 @@ async function run(): Promise<void> {
   const commentable = commentableLines(diff as unknown as string)
   await write('commentable-lines.txt', commentable.map(line => `${line}\n`).join(''))
 
+  const merges = await autoMerge(
+    { autoMergeEnabled: pr.auto_merge !== null, merged: pr.merged },
+    async () => {
+      const result = await octokit.graphql<{
+        repository: { pullRequest: { isInMergeQueue: boolean } }
+      }>(
+        `query($owner: String!, $repo: String!, $number: Int!) {
+          repository(owner: $owner, name: $repo) {
+            pullRequest(number: $number) { isInMergeQueue }
+          }
+        }`,
+        { ...repo, number }
+      )
+      return result.repository.pullRequest.isInMergeQueue
+    }
+  )
+
   core.setOutput('output-dir', outputDir)
   core.setOutput('head-sha', headSha)
+  core.setOutput('auto-merge', String(merges))
   if (mode === 'disabled') {
     core.setOutput('plan-state', 'disabled')
     core.setOutput('resource-count', '0')
