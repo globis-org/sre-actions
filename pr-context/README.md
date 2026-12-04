@@ -191,6 +191,7 @@ project は次のときに `incomplete` になります。出力の打ち切り�
 | -------------------- | ---------------------------------------------------------------------------- |
 | `output-dir`         | 書き出し先ディレクトリの絶対パス                                             |
 | `head-sha`           | コンテキストを取得した head commit の SHA                                    |
+| `auto-merge`         | auto-merge が有効、merge queue に入っている、マージ済みのいずれかなら `true` |
 | `plan-state`         | plan の状態 ([plan の状態](#plan-の状態-plan-state) を参照)                  |
 | `resource-count`     | 変更リソースの数 (project / workspace ごとに数える)                          |
 | `destroy-or-replace` | destroy または replace されるリソースがあるか (`true` / `false` / `unknown`) |

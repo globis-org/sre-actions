@@ -44,6 +44,10 @@ outputs:
     description: Absolute path of the directory the context files were written into
   head-sha:
     description: Head commit SHA the context was collected for
+  auto-merge:
+    description: |
+      Whether the pull request gets merged without waiting for the review: true when auto-merge is enabled,
+      the pull request is in the merge queue, or it is already merged; otherwise false.
   plan-state:
     description: |
       disabled, pending, none, no-projects, failed, incomplete, changes, or no-changes.
