@@ -18745,9 +18745,9 @@ var require_undici = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/errors.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/errors.js
 var require_errors2 = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/errors.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/errors.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.WebAPIFileUploadReadFileDataError = exports2.WebAPIFileUploadInvalidArgumentsError = exports2.WebAPIRateLimitedError = exports2.WebAPIHTTPError = exports2.WebAPIRequestError = exports2.WebAPIPlatformError = exports2.SlackError = exports2.ErrorCode = void 0;
@@ -18830,12 +18830,12 @@ var require_errors2 = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/package.json
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/package.json
 var require_package = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/package.json"(exports2, module2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/package.json"(exports2, module2) {
     module2.exports = {
       name: "@slack/web-api",
-      version: "8.2.0",
+      version: "8.5.0",
       description: "Official library for using the Slack Platform's Web API",
       author: "Slack Technologies, LLC",
       license: "MIT",
@@ -18884,7 +18884,7 @@ var require_package = __commonJS({
       },
       dependencies: {
         "@slack/logger": "^5.0.0",
-        "@slack/types": "^3.2.0",
+        "@slack/types": "^3.3.1",
         "@types/node": ">=20",
         "@types/retry": "0.12.5",
         eventemitter3: "^5.0.1",
@@ -18893,8 +18893,8 @@ var require_package = __commonJS({
         retry: "^0.13.1"
       },
       devDependencies: {
-        "@types/busboy": "^1.5.4",
-        "@types/sinon": "^22.0.0",
+        "@types/busboy": "^1.5.5",
+        "@types/sinon": "^22.0.2",
         busboy: "^1",
         nock: "^14.0.17",
         sinon: "^22.1.0",
@@ -18907,9 +18907,9 @@ var require_package = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/instrument.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/instrument.js
 var require_instrument = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/instrument.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/instrument.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -19074,9 +19074,9 @@ var require_dist = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/logger.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/logger.js
 var require_logger = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/logger.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/logger.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.LogLevel = void 0;
@@ -19105,9 +19105,9 @@ var require_logger = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/retry-policies.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/retry-policies.js
 var require_retry_policies = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/retry-policies.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/retry-policies.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.rapidRetryPolicy = exports2.fiveRetriesInFiveMinutes = exports2.tenRetriesInAboutThirtyMinutes = void 0;
@@ -19133,25 +19133,25 @@ var require_retry_policies = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/types/request/index.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/types/request/index.js
 var require_request3 = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/types/request/index.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/types/request/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/types/response/index.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/types/response/index.js
 var require_response2 = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/types/response/index.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/types/response/index.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/chat-stream.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/chat-stream.js
 var require_chat_stream = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/chat-stream.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/chat-stream.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.ChatStreamer = void 0;
@@ -20219,9 +20219,9 @@ var require_p_retry = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/file-upload.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/file-upload.js
 var require_file_upload = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/file-upload.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/file-upload.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.getFileUploadJob = getFileUploadJob;
@@ -20256,7 +20256,7 @@ var require_file_upload = __commonJS({
       const fileDataBytesLength = getFileDataLength(fileData);
       const fileUploadJob = {
         // supplied by user
-        alt_text: options.alt_text,
+        alt_txt: options.alt_txt ?? options.alt_text,
         blocks: options.blocks,
         channel_id: options.channels ?? options.channel_id,
         filename: options.filename ?? fileName,
@@ -20487,9 +20487,9 @@ var require_file_upload = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/helpers.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/helpers.js
 var require_helpers = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/helpers.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/helpers.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.default = delay;
@@ -20663,281 +20663,281 @@ var require_eventemitter32 = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/block-kit/block-elements.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/block-kit/block-elements.js
 var require_block_elements = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/block-kit/block-elements.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/block-kit/block-elements.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/block-kit/blocks.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/block-kit/blocks.js
 var require_blocks = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/block-kit/blocks.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/block-kit/blocks.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/block-kit/composition-objects.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/block-kit/composition-objects.js
 var require_composition_objects = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/block-kit/composition-objects.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/block-kit/composition-objects.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/block-kit/extensions.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/block-kit/extensions.js
 var require_extensions = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/block-kit/extensions.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/block-kit/extensions.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/calls.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/calls.js
 var require_calls = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/calls.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/calls.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/chunk.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/chunk.js
 var require_chunk = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/chunk.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/chunk.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/dialog.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/dialog.js
 var require_dialog = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/dialog.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/dialog.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/agent.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/agent.js
 var require_agent2 = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/agent.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/agent.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/app.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/app.js
 var require_app = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/app.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/app.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/assistant.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/assistant.js
 var require_assistant = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/assistant.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/assistant.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/call.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/call.js
 var require_call = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/call.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/call.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/channel.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/channel.js
 var require_channel = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/channel.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/channel.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/dnd.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/dnd.js
 var require_dnd = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/dnd.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/dnd.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/email.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/email.js
 var require_email = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/email.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/email.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/emoji.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/emoji.js
 var require_emoji = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/emoji.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/emoji.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/file.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/file.js
 var require_file2 = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/file.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/file.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/function.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/function.js
 var require_function = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/function.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/function.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/grid-migration.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/grid-migration.js
 var require_grid_migration = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/grid-migration.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/grid-migration.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/group.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/group.js
 var require_group = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/group.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/group.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/im.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/im.js
 var require_im = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/im.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/im.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/invite.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/invite.js
 var require_invite = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/invite.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/invite.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/link-shared.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/link-shared.js
 var require_link_shared = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/link-shared.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/link-shared.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/member.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/member.js
 var require_member = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/member.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/member.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/message.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/message.js
 var require_message = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/message.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/message.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/message-metadata.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/message-metadata.js
 var require_message_metadata = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/message-metadata.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/message-metadata.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/pin.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/pin.js
 var require_pin = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/pin.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/pin.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/reaction.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/reaction.js
 var require_reaction = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/reaction.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/reaction.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/shared-channel.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/shared-channel.js
 var require_shared_channel = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/shared-channel.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/shared-channel.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/star.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/star.js
 var require_star = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/star.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/star.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/steps-from-apps.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/steps-from-apps.js
 var require_steps_from_apps = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/steps-from-apps.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/steps-from-apps.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/subteam.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/subteam.js
 var require_subteam = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/subteam.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/subteam.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/team.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/team.js
 var require_team = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/team.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/team.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/token.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/token.js
 var require_token = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/token.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/token.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/user.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/user.js
 var require_user = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/user.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/user.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/index.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/index.js
 var require_events2 = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/events/index.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/events/index.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -20986,17 +20986,17 @@ var require_events2 = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/message-attachments.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/message-attachments.js
 var require_message_attachments = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/message-attachments.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/message-attachments.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/message-metadata.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/message-metadata.js
 var require_message_metadata2 = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/message-metadata.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/message-metadata.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
     exports2.CustomFieldType = exports2.EntityType = void 0;
@@ -21026,17 +21026,17 @@ var require_message_metadata2 = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/views.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/views.js
 var require_views = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/views.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/views.js"(exports2) {
     "use strict";
     Object.defineProperty(exports2, "__esModule", { value: true });
   }
 });
 
-// ../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/index.js
+// ../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/index.js
 var require_dist3 = __commonJS({
-  "../node_modules/.pnpm/@slack+types@3.2.0/node_modules/@slack/types/dist/index.js"(exports2) {
+  "../node_modules/.pnpm/@slack+types@3.3.1/node_modules/@slack/types/dist/index.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -21069,9 +21069,9 @@ var require_dist3 = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/methods.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/methods.js
 var require_methods = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/methods.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/methods.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -21155,6 +21155,27 @@ var require_methods = __commonJS({
              * @see {@link https://docs.slack.dev/reference/methods/admin.apps.config.set `admin.apps.config.set` API reference}.
              */
             set: bindApiCall(this, "admin.apps.config.set")
+          },
+          mcp: {
+            servers: {
+              /**
+               * @description List third-party app MCP servers approved for an organization.
+               * @see {@link https://docs.slack.dev/reference/methods/admin.apps.mcp.servers.list `admin.apps.mcp.servers.list` API reference}.
+               */
+              list: bindApiCallWithOptionalArgument(this, "admin.apps.mcp.servers.list"),
+              permissions: {
+                /**
+                 * @description List MCP servers for an app with their access control permissions.
+                 * @see {@link https://docs.slack.dev/reference/methods/admin.apps.mcp.servers.permissions.list `admin.apps.mcp.servers.permissions.list` API reference}.
+                 */
+                list: bindApiCall(this, "admin.apps.mcp.servers.permissions.list"),
+                /**
+                 * @description Set the access control permission for who can use an MCP server.
+                 * @see {@link https://docs.slack.dev/reference/methods/admin.apps.mcp.servers.permissions.set `admin.apps.mcp.servers.permissions.set` API reference}.
+                 */
+                set: bindApiCall(this, "admin.apps.mcp.servers.permissions.set")
+              }
+            }
           },
           requests: {
             /**
@@ -21457,6 +21478,30 @@ var require_methods = __commonJS({
            */
           removeAssignments: bindApiCall(this, "admin.roles.removeAssignments")
         },
+        slackbot: {
+          skills: {
+            /**
+             * @description Lists metadata for Slackbot skills owned by an organization.
+             * @see {@link https://docs.slack.dev/reference/methods/admin.slackbot.skills.list `admin.slackbot.skills.list` API reference}.
+             */
+            list: bindApiCallWithOptionalArgument(this, "admin.slackbot.skills.list"),
+            /**
+             * @description Publishes Slackbot skills to an organization's catalog.
+             * @see {@link https://docs.slack.dev/reference/methods/admin.slackbot.skills.publish `admin.slackbot.skills.publish` API reference}.
+             */
+            publish: bindApiCall(this, "admin.slackbot.skills.publish"),
+            /**
+             * @description Sets who a Slackbot skill is automatically turned on for.
+             * @see {@link https://docs.slack.dev/reference/methods/admin.slackbot.skills.setAutoEnabled `admin.slackbot.skills.setAutoEnabled` API reference}.
+             */
+            setAutoEnabled: bindApiCall(this, "admin.slackbot.skills.setAutoEnabled"),
+            /**
+             * @description Removes Slackbot skills from the org catalog, preserving access, libraries, and deployments.
+             * @see {@link https://docs.slack.dev/reference/methods/admin.slackbot.skills.unpublish `admin.slackbot.skills.unpublish` API reference}.
+             */
+            unpublish: bindApiCall(this, "admin.slackbot.skills.unpublish")
+          }
+        },
         teams: {
           admins: {
             /**
@@ -21733,6 +21778,18 @@ var require_methods = __commonJS({
         test: bindApiCallWithOptionalArgument(this, "api.test")
       };
       assistant = {
+        search: {
+          /**
+           * @description Searches messages, files, channels and users across your Slack organization.
+           * @see {@link https://docs.slack.dev/reference/methods/assistant.search.context `assistant.search.context` API reference}.
+           */
+          context: bindApiCall(this, "assistant.search.context"),
+          /**
+           * @description Returns search capabilities on a given team.
+           * @see {@link https://docs.slack.dev/reference/methods/assistant.search.info `assistant.search.info` API reference}.
+           */
+          info: bindApiCallWithOptionalArgument(this, "assistant.search.info")
+        },
         threads: {
           /**
            * @description Set loading status to indicate that the app is building a response.
@@ -21770,6 +21827,22 @@ var require_methods = __commonJS({
             list: bindApiCall(this, "apps.event.authorizations.list")
           }
         },
+        icon: {
+          /**
+           * @description Sets the app icon.
+           * @see {@link https://docs.slack.dev/reference/methods/apps.icon.set `apps.icon.set` API reference}.
+           */
+          set: bindApiCall(this, "apps.icon.set")
+        },
+        managed: {
+          permissions: {
+            /**
+             * @description Set who can interact with a managed app.
+             * @see {@link https://docs.slack.dev/reference/methods/apps.managed.permissions.set `apps.managed.permissions.set` API reference}.
+             */
+            set: bindApiCall(this, "apps.managed.permissions.set")
+          }
+        },
         manifest: {
           /**
            * @description Create an app from an app manifest.
@@ -21804,6 +21877,16 @@ var require_methods = __commonJS({
         uninstall: bindApiCall(this, "apps.uninstall"),
         user: {
           connection: {
+            /**
+             * @description Updates the connection status between an app and many users in one call, for backfilling an existing user base.
+             * @see {@link https://docs.slack.dev/reference/methods/apps.user.connection.bulkUpdate `apps.user.connection.bulkUpdate` API reference}.
+             */
+            bulkUpdate: bindApiCall(this, "apps.user.connection.bulkUpdate"),
+            /**
+             * @description Opens or updates a standardized authentication modal for the calling app.
+             * @see {@link https://docs.slack.dev/reference/methods/apps.user.connection.requestAuth `apps.user.connection.requestAuth` API reference}.
+             */
+            requestAuth: bindApiCall(this, "apps.user.connection.requestAuth"),
             /**
              * @description Updates the connection status between a user and an app.
              * @see {@link https://docs.slack.dev/reference/methods/apps.user.connection.update `apps.user.connection.update` API reference}.
@@ -21921,6 +22004,11 @@ var require_methods = __commonJS({
          * @see {@link https://docs.slack.dev/reference/methods/canvases.edit `canvases.edit` API reference}.
          */
         edit: bindApiCall(this, "canvases.edit"),
+        /**
+         * @description Get the content of a canvas as markdown (default) or HTML.
+         * @see {@link https://docs.slack.dev/reference/methods/canvases.getContent `canvases.getContent` API reference}.
+         */
+        getContent: bindApiCall(this, "canvases.getContent"),
         sections: {
           /**
            * @description Find sections matching the provided criteria.
@@ -22237,7 +22325,7 @@ var require_methods = __commonJS({
          * Supports a single file upload
          * Supply:
          * - (required) single file or content
-         * - (optional) channel, alt_text, snippet_type,
+         * - (optional) channel, alt_txt, snippet_type,
          * Supports multiple file uploads
          * Supply:
          * - multiple upload_files
@@ -22430,6 +22518,47 @@ var require_methods = __commonJS({
          * @see {@link https://docs.slack.dev/reference/methods/search.messages search.messages` API reference}.
          */
         messages: bindApiCall(this, "search.messages")
+      };
+      slackbot = {
+        skills: {
+          /**
+           * @description Creates a skill from markdown instructions, or turns an existing canvas the caller owns into a skill.
+           * @see {@link https://docs.slack.dev/reference/methods/slackbot.skills.create `slackbot.skills.create` API reference}.
+           */
+          create: bindApiCall(this, "slackbot.skills.create"),
+          /**
+           * @description Deletes a Slackbot skill and its canvas, and removes it from every library, skill set, and the org catalog.
+           * @see {@link https://docs.slack.dev/reference/methods/slackbot.skills.delete `slackbot.skills.delete` API reference}.
+           */
+          delete: bindApiCall(this, "slackbot.skills.delete"),
+          /**
+           * @description Returns one Slackbot skill, including its instructions.
+           * @see {@link https://docs.slack.dev/reference/methods/slackbot.skills.info `slackbot.skills.info` API reference}.
+           */
+          info: bindApiCall(this, "slackbot.skills.info"),
+          library: {
+            /**
+             * @description Turns a skill on in the caller's Slackbot library.
+             * @see {@link https://docs.slack.dev/reference/methods/slackbot.skills.library.add `slackbot.skills.library.add` API reference}.
+             */
+            add: bindApiCall(this, "slackbot.skills.library.add"),
+            /**
+             * @description Turns a skill off in the caller's Slackbot library.
+             * @see {@link https://docs.slack.dev/reference/methods/slackbot.skills.library.remove `slackbot.skills.library.remove` API reference}.
+             */
+            remove: bindApiCall(this, "slackbot.skills.library.remove")
+          },
+          /**
+           * @description Lists Slackbot skills from the caller's point of view. Instructions are not included.
+           * @see {@link https://docs.slack.dev/reference/methods/slackbot.skills.list `slackbot.skills.list` API reference}.
+           */
+          list: bindApiCallWithOptionalArgument(this, "slackbot.skills.list"),
+          /**
+           * @description Changes a Slackbot skill's instructions or metadata.
+           * @see {@link https://docs.slack.dev/reference/methods/slackbot.skills.update `slackbot.skills.update` API reference}.
+           */
+          update: bindApiCall(this, "slackbot.skills.update")
+        }
       };
       slackLists = {
         access: {
@@ -22748,9 +22877,9 @@ var require_methods = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/WebClient.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/WebClient.js
 var require_WebClient = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/WebClient.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/WebClient.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
@@ -22797,7 +22926,6 @@ var require_WebClient = __commonJS({
     exports2.buildThreadTsWarningMessage = buildThreadTsWarningMessage;
     var node_path_1 = require("node:path");
     var node_querystring_1 = require("node:querystring");
-    var node_util_1 = require("node:util");
     var node_zlib_1 = __importDefault(require("node:zlib"));
     var p_queue_1 = __importDefault(require_dist2());
     var p_retry_1 = __importStar(require_p_retry());
@@ -22913,11 +23041,10 @@ var require_WebClient = __commonJS({
         if (options.token)
           headers.Authorization = `Bearer ${options.token}`;
         const url = this.deriveRequestUrl(method);
-        const response = await this.makeRequest(url, {
+        const { response, result } = await this.makeRequest(url, {
           team_id: this.teamId,
           ...options
-        }, headers);
-        const result = await this.buildResult(response);
+        }, headers, async (response2) => ({ response: response2, result: await this.buildResult(response2) }));
         this.logger.debug(`http request result: ${JSON.stringify(redact(result))}`);
         if (result.response_metadata !== void 0 && result.response_metadata.warnings !== void 0) {
           result.response_metadata.warnings.forEach(this.logger.warn.bind(this.logger));
@@ -23064,7 +23191,7 @@ var require_WebClient = __commonJS({
           const options = {
             filename: upload.filename,
             length: upload.length,
-            alt_text: upload.alt_text,
+            alt_txt: upload.alt_txt,
             snippet_type: upload.snippet_type
           };
           if ("token" in upload) {
@@ -23095,13 +23222,9 @@ var require_WebClient = __commonJS({
             const headers = {};
             if (options.token)
               headers.Authorization = `Bearer ${options.token}`;
-            const uploadRes = await this.makeRequest(upload_url, {
+            const responseBody = await this.makeRequest(upload_url, {
               body
-            }, headers);
-            if (uploadRes.status !== 200) {
-              return Promise.reject(Error(`Failed to upload file (id:${file_id}, filename: ${filename})`));
-            }
-            const responseBody = await uploadRes.text();
+            }, headers, (response) => response.text());
             const returnData = { ok: true, body: responseBody };
             return Promise.resolve(returnData);
           }
@@ -23125,7 +23248,7 @@ var require_WebClient = __commonJS({
       /**
        * Low-level function to make a single API request. handles queuing, retries, and http-level errors
        */
-      async makeRequest(url, body, headers = {}) {
+      async makeRequest(url, body, headers, parseResponse) {
         const task = () => this.requestQueue.add(async () => {
           if (url.endsWith("/apps.event.authorizations.list")) {
             body.token = void 0;
@@ -23164,7 +23287,7 @@ var require_WebClient = __commonJS({
               const responseBody = await response.text();
               throw new errors_1.WebAPIHTTPError(response.status, response.statusText, Object.fromEntries(response.headers.entries()), responseBody);
             }
-            return response;
+            return await parseResponse(response);
           } catch (error2) {
             if (error2 instanceof p_retry_1.AbortError) {
               throw error2;
@@ -23253,8 +23376,8 @@ var require_WebClient = __commonJS({
         const isGzipResponse = contentType === "application/gzip";
         let data;
         if (isGzipResponse) {
+          const buffer = Buffer.from(await response.arrayBuffer());
           try {
-            const buffer = Buffer.from(await response.arrayBuffer());
             const unzippedData = await new Promise((resolve, reject) => {
               node_zlib_1.default.unzip(buffer, (err, buf) => {
                 if (err) {
@@ -23275,9 +23398,6 @@ var require_WebClient = __commonJS({
           } catch (err) {
             data = { ok: false, error: err };
           }
-        } else if (!isGzipResponse && response.url.endsWith("/admin.analytics.getFile")) {
-          const buffer = await response.arrayBuffer();
-          data = JSON.parse(new node_util_1.TextDecoder().decode(buffer));
         } else {
           const text = await response.text();
           try {
@@ -23391,9 +23511,9 @@ var require_WebClient = __commonJS({
   }
 });
 
-// ../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/index.js
+// ../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/index.js
 var require_dist4 = __commonJS({
-  "../node_modules/.pnpm/@slack+web-api@8.2.0/node_modules/@slack/web-api/dist/index.js"(exports2) {
+  "../node_modules/.pnpm/@slack+web-api@8.5.0/node_modules/@slack/web-api/dist/index.js"(exports2) {
     "use strict";
     var __createBinding = exports2 && exports2.__createBinding || (Object.create ? (function(o, m, k, k2) {
       if (k2 === void 0) k2 = k;
