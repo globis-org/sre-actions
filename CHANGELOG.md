@@ -1,5 +1,14 @@
 # Changelog
 
+## [v1.5.1](https://github.com/globis-org/sre-actions/compare/v1.5.0...v1.5.1) - 2026-12-07
+
+- chore(deps): update jdx/mise-action action to v5.2.4 by @renovate[bot] in https://github.com/globis-org/sre-actions/pull/181
+- chore(deps): update jdx/mise-action action to v5.2.5 by @renovate[bot] in https://github.com/globis-org/sre-actions/pull/184
+- feat(pr-context): レビューを待たずにマージされる PR かを auto-merge として出力する by @yukin01 in https://github.com/globis-org/sre-actions/pull/187
+- chore(deps): update github-actions by @renovate[bot] in https://github.com/globis-org/sre-actions/pull/185
+- fix(deps): update npm dependencies (non-major) by @renovate[bot] in https://github.com/globis-org/sre-actions/pull/180
+- fix(deps): update dependency minimatch to v11 [security] by @renovate[bot] in https://github.com/globis-org/sre-actions/pull/188
+
 ## [v1.5.0](https://github.com/globis-org/sre-actions/compare/v1.4.1...v1.5.0) - 2026-11-02
 
 - modify(pr-context): forget を一覧に載せ、解釈できない変更は incomplete にし、コメントできる行の一覧を書き出す by @yukin01 in https://github.com/globis-org/sre-actions/pull/173
