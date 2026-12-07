@@ -24157,6 +24157,14 @@ function commentableLines(diff) {
   return result;
 }
 
+// src/merge.ts
+async function autoMerge(facts, isInMergeQueue) {
+  if (facts.autoMergeEnabled || facts.merged) {
+    return true;
+  }
+  return isInMergeQueue();
+}
+
 // src/tfc.ts
 var TfcClient = class {
   constructor(hostname, token, fetchFn = fetch) {
@@ -24756,8 +24764,23 @@ async function run() {
   const commentable = commentableLines(diff);
   await write("commentable-lines.txt", commentable.map((line) => `${line}
 `).join(""));
+  const merges = await autoMerge(
+    { autoMergeEnabled: pr.auto_merge !== null, merged: pr.merged },
+    async () => {
+      const result = await octokit.graphql(
+        `query($owner: String!, $repo: String!, $number: Int!) {
+          repository(owner: $owner, name: $repo) {
+            pullRequest(number: $number) { isInMergeQueue }
+          }
+        }`,
+        { ...repo, number }
+      );
+      return result.repository.pullRequest.isInMergeQueue;
+    }
+  );
   setOutput("output-dir", outputDir);
   setOutput("head-sha", headSha);
+  setOutput("auto-merge", String(merges));
   if (mode === "disabled") {
     setOutput("plan-state", "disabled");
     setOutput("resource-count", "0");
